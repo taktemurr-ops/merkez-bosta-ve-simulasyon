@@ -1,1 +1,1 @@
-15 sakin oyun: fener, maden, çiftlik, akvaryum, kasaba ve fazlası!
+15 sakin simülasyon: atölyende üret, çiftliğini mevsime göre ek, akvaryumunu ve kasabanı kur. Sen yokken de üretim sürer.
