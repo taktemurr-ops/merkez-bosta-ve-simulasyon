@@ -13,7 +13,7 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 11fc5fe0da0b93c6ba5fdbfd62ab4d68a245926c
+      ref: fa993201d44eddcbdd4ebec09fc14685cf26803f
   # Merkezdeki oyunlar (her biri kendi deposunda)
   oyun_bosta_tiklayici:
     git:
@@ -120,11 +120,11 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 11fc5fe0da0b93c6ba5fdbfd62ab4d68a245926c
+      ref: fa993201d44eddcbdd4ebec09fc14685cf26803f
   simulasyon_motoru:
     git:
       url: https://github.com/taktemurr-ops/simulasyon-motoru
-      ref: f84ac14f09d3d96d714b5242c69217de2e4090d1
+      ref: 5d6982dd35a7accc29877e455841d69cdd9b3114
 
 dev_dependencies:
   flutter_test:
