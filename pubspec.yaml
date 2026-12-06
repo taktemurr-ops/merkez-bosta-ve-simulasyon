@@ -13,7 +13,7 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 3376d1f2712d5c7a9eb375b55df9bc09b9a5f935
+      ref: 0ec9916ab81842c4803c2b0673d1c49d9be24cbd
   # Merkezdeki oyunlar (her biri kendi deposunda)
   oyun_bosta_tiklayici:
     git:
@@ -120,7 +120,7 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 3376d1f2712d5c7a9eb375b55df9bc09b9a5f935
+      ref: 0ec9916ab81842c4803c2b0673d1c49d9be24cbd
   simulasyon_motoru:
     git:
       url: https://github.com/taktemurr-ops/simulasyon-motoru
