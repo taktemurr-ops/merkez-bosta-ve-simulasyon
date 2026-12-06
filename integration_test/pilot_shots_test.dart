@@ -46,6 +46,8 @@ Future<HubServices> _services() async {
     'rd.fav': 'oyun-bosta-fabrika,oyun-bosta-madencilik,oyun-ciftlik',
     'rd.recent': 'oyun-bosta-fabrika,oyun-mahalle-bakkali,oyun-kervansaray-isletmesi',
     'rd.log': jsonEncode(log),
+    // Örnek ilerleme (tamamlanan bölümler, yıldızlar): çıkartmalar ve profil sayıları.
+    for (final id in const ['oyun-bosta-fabrika', 'oyun-bosta-madencilik', 'oyun-mahalle-bakkali', 'oyun-ciftlik', 'oyun-kervansaray-isletmesi', 'oyun-bosta-uzay', 'oyun-restoran-isletme']) 'hub.sum.$id': jsonEncode({'c': 3, 's': 7, 'x': 300, 'd': ''}),
   });
   final backend = await PrefsBackend.create();
   final s = HubServices(
