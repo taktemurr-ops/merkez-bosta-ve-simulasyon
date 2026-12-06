@@ -143,6 +143,7 @@ flutter:
     - assets/sfx/
     - assets/config/
     - assets/branding/
+    - assets/approved/
     - assets/rd/
   # Yeni tasarım yazı tipleri (SIL Open Font License 1.1): Fira Sans
   # (assets/fonts/FiraSans-OFL.txt) ve başlık için Archivo Black (assets/fonts/ArchivoBlack-OFL.txt).
@@ -174,7 +175,6 @@ flutter:
       fonts:
         - asset: assets/fonts/ArchivoBlack-Regular.ttf
           weight: 900
-    - assets/approved/
 
 flutter_launcher_icons:
   android: true
