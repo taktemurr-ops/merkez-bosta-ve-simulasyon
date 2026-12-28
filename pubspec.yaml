@@ -124,7 +124,7 @@ dependency_overrides:
   simulasyon_motoru:
     git:
       url: https://github.com/taktemurr-ops/simulasyon-motoru
-      ref: 5d6982dd35a7accc29877e455841d69cdd9b3114
+      ref: ba30b0e11700230939e34786262905f5ec0583c2
 
 dev_dependencies:
   flutter_test:
